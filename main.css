@@ -1,0 +1,194 @@
+/*Reset*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header,
+section h2, 
+section h3,
+form button {
+  font-family: "Bungee", sans-serif;
+   font-weight: normal; /*Ajustar a espessura da fonte*/
+}
+
+body,
+input,
+textarea {
+  font-family: "Roboto", sans-serif;
+}
+
+/* */
+header {
+  padding: 15px 0;
+  background-color:  #182c61;
+  color: #ecf0f1;
+}
+
+/*Ajustar a espessura da fonte h1
+A configuração acima já contempla essa.
+header,
+section h2,
+section h3 {
+  font-weight: normal;
+}
+  */
+
+
+/**/
+header nav li {
+  display: inline; /*Alinhar um ao lado do outro*/
+  margin-left: 16px;
+  font-size: 14px;
+}
+
+/*Configurando o link*/
+header nav li a {
+  color: #ecf0f1;
+  text-decoration: none;
+}
+
+/*Configurndo a largura do conteúdo no monitor, a partir dessa larura o conteúdo vai se ajustando no meio e configurar o logo na esquerda e menu na direita*/
+.container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Colocar o conteúdo ao lado da logo*/
+header .container,
+section .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*Ajustar tamamho de imagens*/
+.brands-list img {
+  height: 24px;
+}
+
+/*Colocar os logos um ao lado do outro*/
+.brands-list li{
+  display: inline;
+  margin-right: 8px;
+}
+
+/*O conteúdo estava no meio da imagen, jogar para o topo, subscreve a configuração anterior "cascata"*/
+section .container {
+  align-items: flex-start;
+}
+
+/*Afatar o conteúdo do cabeçalho*/
+section {
+  padding: 24px 0;
+}
+
+section h2 {
+  margin-bottom: 16px;
+}
+
+section {
+  color: #182c61;
+}
+
+section p {
+  margin-bottom: 8px;
+}
+
+.store-front {
+  margin-right: 32px;
+}
+
+/*Add nova fonte, google fonts
+.bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  .roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+*/
+
+/**/
+.social-links img {
+  height: 24px;
+}
+
+/*Alinhar os ícones sociais lado a lado*/
+.social-links li {
+  display: inline;
+  margin-right: 8px;
+}
+
+/*Remover o ponto preto ao lado das logos*/
+.social-links li a {
+  text-decoration: none;
+}
+
+/*Manter os campos de contato em linha*/
+#contact .container {
+  display: block;
+}
+
+/**/
+.contact-methods {
+  display: flex;
+  justify-content: space-between; /*espaçar os itens dividindo o espaço por igual*/
+}
+
+form input,
+textarea,
+form button {
+  display: block; /*Colocar os itens um embaixo do outro*/
+  width: 320px;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+
+/*Bloquear o textarea para que o usuário não consiga redimensioná-lo*/
+form textarea {
+  resize: none;
+  height: 180px;
+}
+
+section h3 {
+  margin-bottom: 16px;
+}
+
+form button {
+  background-color: #182c61;
+  color: #ecf0f1;
+  border: none;
+  cursor: pointer; /*Colocar a mão no cursor*/
+}
+
+/*Mudar a cor do botão ao passar o mouse sobre o mesmo*/
+form button:hover {
+  background-color: #264088;
+}
+
+input:focus, textarea:focus {
+  outline: #182c61;
+}
+
+footer {
+  background-color: #182c61;
+  color: #ecf0f1;
+  padding: 16px 0;
+}
+
+
+
+
+
+
+
+
